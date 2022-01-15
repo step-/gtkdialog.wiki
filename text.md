@@ -34,6 +34,13 @@ The following custom tag attributes are available:
 | block-function-signals | Block signal emissions from functions | `true` or `false` | 0.7.21 |
 | file-monitor | Emit signal when input file(s) change | `true` or `false` | 0.8.1 |
 | auto-refresh | Auto refresh when input file(s) change | `true` or `false` | 0.8.1 |
+| hscrollbar-policy | Policy for the horizontal scrollbar | `0`, `1`, `2` (always, automatic, never) | 0.8.4+ |
+| vscrollbar-policy | Policy for the vertical scrollbar | `0`, `1`, `2` (always, automatic, never) | 0.8.4+ |
+| scrollable | Scrolled window capability | `true` or `false` | 0.8.4+ |
+| height | Scrolled window dimension | An integer > `0` or -`1` to ignore | 0.8.4+ |
+| width | Scrolled window dimension | An integer > `0` or -`1` to ignore | 0.8.4+ |
+| shadow-type | Viewport shadow type | `0` to 4 (see GtkShadowType) | 0.8.4+ |
+| scroll-to-bottom | Scroll to bottom on refresh | `true` or `false` | 0.8.4+ |
 
 ## Directives ##
 

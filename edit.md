@@ -38,6 +38,7 @@ The following custom tag attributes are available:
 | auto-refresh | Auto refresh when input file(s) change | `true` or `false` | 0.8.1 |
 | hscrollbar-policy | Policy for the horizontal scrollbar | `0`, `1`, `2` (always, automatic, never) | 0.8.1 |
 | vscrollbar-policy | Policy for the vertical scrollbar | `0`, `1`, `2` (always, automatic, never) | 0.8.1 |
+| scroll-to-bottom | Scroll to bottom on refresh | `true` or `false` | 0.8.4+ |
 
 ## Directives ##
 
