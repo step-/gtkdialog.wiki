@@ -12,6 +12,8 @@ There is a development forum available [here](http://www.murga-linux.com/puppy/v
 
 As of 2021-11-10 @dimkr and @01micko have added basic Wayland compositor support for layers and screen anchoring (GTK+ 3 only).
 
+As of 2022-01-15 @step- has extended [inotify](https://en.wikipedia.org/wiki/Inotify) support for GTK+ 3, and added "scrolling to bottom on refresh" to the [edit](edit) and [text](text) widgets.
+
 ## Documentation ##
 
 HTML documentation is in the doc/reference directory, and examples are in the examples directory. (The examples may be out of date and need testing.)
@@ -49,4 +51,4 @@ László Pere's original [Gtkdialog homepage](http://linux.pte.hu/~pipas/gtkdial
 ## Links ##
 
   * Gtkdialog on [Freshmeat](http://freshmeat.net/projects/gtkdialog)
-  * Thunor: [Blog](http://thunor.org.uk)
+  * Thunor: [Blog](http://www.users.waitrose.com/~thunor/)
